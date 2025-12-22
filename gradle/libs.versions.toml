@@ -1,0 +1,28 @@
+[versions]
+
+ktor = "3.3.3"
+kotlin = "2.3.0"
+kotlinx = "1.9.0"
+slf4j = "2.0.17"
+
+[libraries]
+
+# WEBSERVER
+ktor-server-core = { module = "io.ktor:ktor-server-core-jvm", version.ref = "ktor" }
+ktor-server-cio = { module = "io.ktor:ktor-server-cio-jvm", version.ref = "ktor" }
+ktor-server-auth = { module = "io.ktor:ktor-server-auth-jvm", version.ref = "ktor" }
+ktor-server-cors = { module = "io.ktor:ktor-server-cors-jvm", version.ref = "ktor" }
+ktor-server-content-negotiation = { module = "io.ktor:ktor-server-content-negotiation-jvm", version.ref = "ktor" }
+
+# SERIALIZATION
+kotlinx-serialization-core = { module = "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm", version.ref = "kotlinx" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm", version.ref = "kotlinx" }
+
+# LOGGING
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
+
+[bundles]
+ktor-server = ["ktor-server-core", "ktor-server-cio", "ktor-server-auth", "ktor-server-cors", "ktor-server-content-negotiation"]
+kotlinx-serialization = ["kotlinx-serialization-core", "kotlinx-serialization-json"]
+slf4j = ["slf4j-api", "slf4j-simple"]

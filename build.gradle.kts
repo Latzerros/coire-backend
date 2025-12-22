@@ -1,15 +1,17 @@
 plugins {
-    kotlin("jvm") version "2.2.21"
+    kotlin("jvm") version libs.versions.kotlin.get()
 }
 
 group = "net.coire"
-version = "1.0-SNAPSHOT"
 
 repositories {
     mavenCentral()
 }
 
 dependencies {
+    implementation(libs.bundles.ktor.server)
+    implementation(libs.bundles.kotlinx.serialization)
+    implementation(libs.bundles.slf4j)
     testImplementation(kotlin("test"))
 }
 
