@@ -5,6 +5,7 @@ kotlin = "2.3.0"
 kotlinx = "1.9.0"
 slf4j = "2.0.17"
 logback = "1.5.22"
+smiley4-swagger = "5.4.0"
 
 [libraries]
 
@@ -15,6 +16,10 @@ ktor-server-auth = { module = "io.ktor:ktor-server-auth-jvm", version.ref = "kto
 ktor-server-cors = { module = "io.ktor:ktor-server-cors-jvm", version.ref = "ktor" }
 ktor-server-content-negotiation = { module = "io.ktor:ktor-server-content-negotiation-jvm", version.ref = "ktor" }
 
+# API SPECIFICATION
+smiley4-ktor-openapi = { module = "io.github.smiley4:ktor-openapi", version.ref = "smiley4-swagger" }
+smiley4-ktor-swaggerui = { module = "io.github.smiley4:ktor-swagger-ui", version.ref = "smiley4-swagger" }
+
 # SERIALIZATION
 kotlinx-serialization-core = { module = "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm", version.ref = "kotlinx" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm", version.ref = "kotlinx" }
@@ -24,6 +29,6 @@ slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
 logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
 
 [bundles]
-ktor-server = ["ktor-server-core", "ktor-server-cio", "ktor-server-auth", "ktor-server-cors", "ktor-server-content-negotiation"]
+ktor-server = ["ktor-server-core", "ktor-server-cio", "ktor-server-auth", "ktor-server-cors", "ktor-server-content-negotiation", "smiley4-ktor-openapi", "smiley4-ktor-swaggerui"]
 kotlinx-serialization = ["kotlinx-serialization-core", "kotlinx-serialization-json"]
 slf4j = ["slf4j-api", "logback-classic"]
