@@ -4,6 +4,7 @@ ktor = "3.3.3"
 kotlin = "2.3.0"
 kotlinx = "1.9.0"
 slf4j = "2.0.17"
+logback = "1.5.22"
 
 [libraries]
 
@@ -20,9 +21,9 @@ kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serializa
 
 # LOGGING
 slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
-slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
 
 [bundles]
 ktor-server = ["ktor-server-core", "ktor-server-cio", "ktor-server-auth", "ktor-server-cors", "ktor-server-content-negotiation"]
 kotlinx-serialization = ["kotlinx-serialization-core", "kotlinx-serialization-json"]
-slf4j = ["slf4j-api", "slf4j-simple"]
+slf4j = ["slf4j-api", "logback-classic"]
