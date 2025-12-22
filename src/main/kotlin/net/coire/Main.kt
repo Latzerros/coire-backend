@@ -6,6 +6,7 @@ import io.ktor.server.cio.CIO
 import io.ktor.server.engine.embeddedServer
 import io.ktor.server.plugins.contentnegotiation.ContentNegotiation
 import io.ktor.server.plugins.cors.routing.CORS
+import io.ktor.server.routing.route
 import io.ktor.server.routing.routing
 import kotlinx.serialization.json.Json
 import net.coire.misc.BANNER
@@ -39,5 +40,12 @@ fun Application.module() {
 
     routing {
         // TODO: Create Endpoints here
+        route("coire") {
+            route("api") {
+                route("v1") {
+
+                }
+            }
+        }
     }
 }
